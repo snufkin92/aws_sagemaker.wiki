@@ -62,3 +62,5 @@ JSON ポリシーでは、us-east-2 リージョン内の 123456789012 アカウ
 * グループを利用する。  
 ![グループを利用する。](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/images/iam-intro-users-and-groups.diagram.png)
 
+
+[ベストプラクティス](https://qiita.com/tmknom/items/303db2d1d928db720888)
